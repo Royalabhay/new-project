@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaCart 3D Store</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow"></div>
+    <header class="topbar">
+      <h1>NovaCart</h1>
+      <div class="search-wrap">
+        <input id="search" type="search" placeholder="Search products..." />
+      </div>
+      <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+    </header>
+
+    <main>
+      <section>
+        <h2>Featured Products</h2>
+        <div id="products" class="product-grid"></div>
+      </section>
+
+      <aside class="cart-panel">
+        <h2>Cart</h2>
+        <ul id="cartItems"></ul>
+        <div class="cart-summary">
+          <p>Items: <span id="itemCount">0</span></p>
+          <p>Total: $<span id="total">0.00</span></p>
+        </div>
+      </aside>
+    </main>
+
+    <template id="productCardTemplate">
+      <article class="product-card" role="button" tabindex="0">
+        <div class="card-inner">
+          <img alt="" />
+          <h3></h3>
+          <p class="desc"></p>
+          <div class="row">
+            <span class="price"></span>
+            <button>Add</button>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
